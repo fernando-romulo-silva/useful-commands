@@ -7,6 +7,17 @@ Ask the model to justify its answers
 
 Generate several different answers and ask the model to choose the best one
 
+
+Quick Example ->
+
+Instead of :
+"Explain REST APIs", 
+
+try:
+"Explain REST APIs to a junior developer in 4 short bullet points. 
+Use a practical web example, avoid heavy jargon, and end with one quick check-your-understanding question."
+
+
 ------------------------------------------------------------------------
 
 1) Be clear and specific: 
@@ -51,7 +62,8 @@ Give a title to the text below:
 Text:
 
 """
-Python is a high-level, multi-paradigm, general-purpose language that supports object-oriented, imperative, functional, and procedural paradigms. It has dynamic typing, and one of its main characteristics is that it allows for easy code readability and requires fewer lines of code compared to the same program in other languages.
+Python is a high-level, multi-paradigm, general-purpose language that supports object-oriented, imperative, functional, and procedural paradigms. 
+It has dynamic typing, and one of its main characteristics is that it allows for easy code readability and requires fewer lines of code compared to the same program in other languages.
 """
 
 Title:
